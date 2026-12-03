@@ -1,5 +1,7 @@
 # 🛡️ Real-Time Credit Card Fraud Detection System
 
+**🚀 Live Interactive Dashboard:** [Launch Streamlit Command Center](https://realtime-fraud-detection-znnw4tphjywyuzak8sxl8.streamlit.app/)
+
 An end-to-end Fintech & Machine Learning system that detects fraudulent credit card transactions under extreme class imbalance (**0.172% fraud rate**), combining **SQL behavioral window features**, **Cost-Sensitive XGBoost**, **Isolation Forest anomaly detection**, **SHAP explainability**, and a **FastAPI + Streamlit** deployment stack.
 
 ---
